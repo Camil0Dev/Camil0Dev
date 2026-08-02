@@ -33,14 +33,7 @@
 *   **[Rescue Deeper](https://github.com/Camil0Dev/Rescue-Deeper-GameJam)** - Plataformero Pixel Art (Game Jam). Implementé controlador con Coyote Time/Jump Buffering, un sistema de destrucción modular por eventos y herramientas (Gizmos).
 *   **[Drunk Driver](https://github.com/Camil0Dev/Drunk-Driver-GameJam)** - Juego arcade 3D (Game Jam). Desarrollé sistemas modulares (Spawners), IA de tráfico mediante waypoints y raycasts (sin NavMesh) y físicas ragdoll.
 
----
 
-### 📈 Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Camil0Dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estadísticas de Camilo" />
-  <img src="https://streak-stats.demolab.com?user=Camil0Dev&theme=tokyonight&hide_border=true" alt="Racha de GitHub" />
-</div>
 
 ---
 
@@ -48,7 +41,7 @@
 
 <div align="center">
   <a href="https://camil0dev.github.io/"><img src="https://img.shields.io/badge/Portafolio-252525?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/camilo-moreno-47120616b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/camilo-moreno-unity-developer/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:camilomoreno4283@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://camilomoreno.itch.io/"><img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io"/></a>
 </div>
