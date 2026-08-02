@@ -29,16 +29,17 @@
 
 ### 🎮 Proyectos Destacados
 
-*   **[Corazón del Saber](https://github.com/Camil0Dev/Corazon-Del-Saber)** - Videojuego académico 2D enfocado en el aprendizaje interactivo. Desarrollo de IA, NavMesh y Tilemaps.
-*   **[Rescue Deeper](https://github.com/Camil0Dev/Rescue-Deeper-GameJam)** - Plataformero Pixel Art (Game Jam). Programación integral del Player Controller y físicas de minería.
-*   **[Drunk Driver](URL_DE_TU_FORK_DE_DRUNK_DRIVER)** - Juego arcade 3D (Game Jam). Desarrollo de físicas de conducción e implementación de un sistema de guardado (SaveSystem).
+*   **[Corazón del Saber](https://github.com/Camil0Dev/Corazon-Del-Saber)** - Videojuego académico 2D. Programé mecánicas de jugador, IA de enemigos base y sistema de combate, además de construir mapas con Tilemaps.
+*   **[Rescue Deeper](https://github.com/Camil0Dev/Rescue-Deeper-GameJam)** - Plataformero Pixel Art (Game Jam). Implementé controlador con Coyote Time/Jump Buffering, un sistema de destrucción modular por eventos y herramientas (Gizmos).
+*   **[Drunk Driver](https://github.com/Camil0Dev/Drunk-Driver-GameJam)** - Juego arcade 3D (Game Jam). Desarrollé sistemas modulares (Spawners), IA de tráfico mediante waypoints y raycasts (sin NavMesh) y físicas ragdoll.
 
 ---
 
 ### 📈 Estadísticas de GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Camil0Dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1F2428&title_color=F59E0B&icon_color=F59E0B" alt="Estadísticas de Camilo" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Camil0Dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estadísticas de Camilo" />
+  <img src="https://streak-stats.demolab.com?user=Camil0Dev&theme=tokyonight&hide_border=true" alt="Racha de GitHub" />
 </div>
 
 ---
