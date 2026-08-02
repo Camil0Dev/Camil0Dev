@@ -4,7 +4,7 @@
 ### Unity Gameplay Programmer | C# Developer
 
 <a href="https://camil0dev.github.io/">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F59E0B&center=true&vCenter=true&width=500&lines=Especializado+en+Mecánicas+de+Juego;Transformando+código+en+diversión;Siempre+aprendiendo,+siempre+creando" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F59E0B&center=true&vCenter=true&width=650&lines=Especializado+en+Mecánicas+de+Juego;Transformando+código+en+diversión;Siempre+aprendiendo,+siempre+creando" alt="Typing SVG" />
 </a>
 
 *Junior Gameplay Programmer enfocado en el desarrollo de mecánicas base, sistemas modulares y herramientas (Dev Tools) usando Unity y C#.*
